@@ -1,0 +1,17 @@
+baseURL = "https://caylermiley.com/"
+languageCode = "en-us"
+title = "Cayler Miley"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Machine Learning Engineer"
+  author = "Cayler Miley"
+  github = "https://github.com/cmiley"
+  linkedin = "https://www.linkedin.com/in/cayler-miley/"
+  email = "cayler@caylermiley.com"
+  resumePDF = "/cayler_miley_resume.pdf"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
